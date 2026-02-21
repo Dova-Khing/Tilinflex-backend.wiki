@@ -10,7 +10,8 @@ Preferir minúsculas y palabras-por-guiones
 feature como uso para nueva funcionalidad
 develop como rama de integracion
 
-**COMMITS\n**
+**COMMITS**
+
 feat ejemplo feat(ci): agregar método de..
 
 docs. cambios en la documentación ejemplo  docs:agregar guía
