@@ -12,8 +12,11 @@ develop como rama de integracion
 
 **COMMITS**
 feat ejemplo feat(ci): agregar método de..
+
 docs. cambios en la documentación ejemplo  docs:agregar guía
+
 refactor  simplificar logica ejemplo refactor(ci) corrección de lógica
+
 fix correcion de errores fix(infra) corregir timeout
 
 
