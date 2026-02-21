@@ -7,7 +7,9 @@ Evitar espacios y caracteres
 Preferir minúsculas y palabras-por-guiones
 
 **estandares para sus nombres**
+
 feature como uso para nueva funcionalidad
+
 develop como rama de integracion
 
 **COMMITS**
