@@ -18,9 +18,9 @@ feat ejemplo feat(ci): agregar método de..
 
 docs. cambios en la documentación ejemplo  docs:agregar guía
 
-refactor  simplificar logica ejemplo refactor(ci) corrección de lógica
+refactor  simplificar logica ejemplo refactor(ci): corrección de lógica
 
-fix correcion de errores fix(infra) corregir timeout
+fix correcion de errores ejemplo fix(infra): corregir timeout
 
 
 
